@@ -1333,3 +1333,9 @@ msgstr "Visa nyheter för den valda sektionen"
 
 #~ msgid "Show section title"
 #~ msgstr "Visa titel på sektionssidorna"
+
+#. translators: %s: the name of the author of the news item
+#: blocks/src/club-news/render.php:57 blocks/src/news/render.php:82 blocks/build/news/render.php:82 blocks/build/club-news/render.php:57
+#, php-format
+msgid "By %s"
+msgstr "Av %s"

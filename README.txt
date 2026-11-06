@@ -4,7 +4,7 @@ Donate link: https://www.myclub.se
 Tags: groups, members, administration
 Requires at least: 6.4
 Tested up to: 7.0
-Stable tag: 1.4.1
+Stable tag: 1.5.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -28,6 +28,14 @@ The components fetch objects from MyClub and store them in WordPress. These obje
 See the blocks below for more information.
 
 This plugin loads a page for all sections that are present for the club in MyClub.
+
+=== News ===
+News from MyClub is imported as ordinary WordPress posts, so it can be shown by your theme and by other plugins just like posts you write yourself.
+
+* Every news item gets the category "News" ("Nyheter" on Swedish sites). Club news also gets the category "Club news" ("Föreningsnyheter"). If "Add news categories for section news" is enabled in the settings, news for a section also gets a category with the name of the section.
+* The image of the news item is added as the featured image of the post. The image text from MyClub is stored as the caption of the image in the media library and is shown below the image in the news blocks.
+* The author from MyClub is stored with the post. It is shown in the news blocks and is used as the author name by your theme, since the imported posts are not written by a WordPress user.
+* New news items are first created as drafts. They are published when their categories and featured image have been added, so that plugins that act when a post is published see the complete post. A news item with a publish date in the future is scheduled instead.
 
 === Appearance ===
 All components are minimally designed to make them easier to customize and fit your website’s design. All headers, tables, images, and similar items have their own CSS classes, allowing you to style them according to your preferences.
@@ -68,6 +76,9 @@ No personal user data is collected or stored. This is only sent when the data is
 
 == Frequently Asked Questions ==
 
+=== Can news be shared to social media automatically? ===
+Yes. Plugins such as Blog2Social, which share a post when it is published, can be used with the imported news. A new news item is published only after its categories and featured image have been added, so you can let the sharing plugin decide what to share based on the category, e.g. "Club news" or the category of a section.
+
 === Caching ===
 The plugin will try to clear cache on the following cache plugins for MyClub sections:
 * Breeze
@@ -87,6 +98,15 @@ The plugin will try to clear cache on the following cache plugins for MyClub sec
 For unsupported cache systems, please contact us to request integration.
 
 == Changelog ==
+= 1.5.0 =
+* News items now show the author from MyClub. The author is shown in the news blocks and replaces the author name in the theme for news imported from MyClub.
+* New news items are created as drafts and published when their categories and featured image have been added, so that plugins that act when a post is published (e.g. Blog2Social) see the complete post. Club news get the "Club news" category before they are published.
+* Fixed the first news item for a new section getting the "Uncategorized" category instead of the section category.
+* Fixed news with a future publish date being created again on every synchronization.
+* Fixed news images without an image text not being imported. The image text is stored as the caption of the image in the media library.
+* Fixed the club news block not using its default styling for the images and the "No news found" message, and the news block for the "No news found" message.
+* Updated myclub/common-lib to 1.0.7.
+
 = 1.4.1 =
 * Fixed a JavaScript error that could stop the calendar and club calendar from being displayed when an activity contained a quotation mark.
 * Activity information is now stored as plain text and escaped when it is displayed.

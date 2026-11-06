@@ -1259,3 +1259,9 @@ msgstr ""
 msgctxt "block description"
 msgid "Display news for a selected section"
 msgstr ""
+
+#. translators: %s: the name of the author of the news item
+#: blocks/src/club-news/render.php:57 blocks/src/news/render.php:82 blocks/build/news/render.php:82 blocks/build/club-news/render.php:57
+#, php-format
+msgid "By %s"
+msgstr ""

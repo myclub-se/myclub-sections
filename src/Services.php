@@ -24,6 +24,7 @@ class Services
         Api::class,
         Blocks::class,
         MyClubCron::class,
+        NewsAuthor::class,
         ShortCodes::class,
         Taxonomy::class,
     ];

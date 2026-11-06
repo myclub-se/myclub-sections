@@ -50,8 +50,14 @@ $myclub_sections_ingress_word_length = (int) get_option( 'myclub_sections_news_i
                         <h4>
                             <?php echo esc_html( $post->post_title ); ?>
                         </h4>
+                        <?php $myclub_sections_club_news_author = \MyClub\MyClubSections\Services\NewsAuthor::getAuthor( $post );
+                        if ( $myclub_sections_club_news_author ) { ?>
+                            <div class="myclub-news-author"><?php
+                                /* translators: %s: the name of the author of the news item */
+                                echo esc_html( sprintf( __( 'By %s', 'myclub-sections' ), $myclub_sections_club_news_author ) ); ?></div>
+                        <?php } ?>
                         <?php if ( $myclub_sections_image_html ) { ?>
-                            <div class="myclub-news-image">
+                            <div class="myclub-club-news-image">
                                 <?php echo wp_kses_post( $myclub_sections_image_html ); ?>
                             </div>
                         <?php } ?>
@@ -96,7 +102,7 @@ $myclub_sections_ingress_word_length = (int) get_option( 'myclub_sections_news_i
             }
             echo '</div>';
             } else {
-                echo '<div class="no-news">' . esc_attr__( 'No news found', 'myclub-sections' ) . '</div>';
+                echo '<div class="no-news-found">' . esc_attr__( 'No news found', 'myclub-sections' ) . '</div>';
             }
             ?>
         </div>
