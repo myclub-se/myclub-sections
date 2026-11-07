@@ -8,6 +8,7 @@ use MyClub\MyClubSections\Services\Admin;
 use MyClub\MyClubSections\Services\Api;
 use MyClub\MyClubSections\Services\Blocks;
 use MyClub\MyClubSections\Services\MyClubCron;
+use MyClub\MyClubSections\Services\NewsAuthor;
 use MyClub\MyClubSections\Services\ShortCodes;
 use MyClub\MyClubSections\Services\Taxonomy;
 
