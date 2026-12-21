@@ -4,7 +4,7 @@ Donate link: https://www.myclub.se
 Tags: groups, members, administration
 Requires at least: 6.4
 Tested up to: 7.2
-Stable tag: 1.5.2
+Stable tag: 1.6.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -98,9 +98,9 @@ The plugin will try to clear cache on the following cache plugins for MyClub sec
 For unsupported cache systems, please contact us to request integration.
 
 == Changelog ==
-= 1.5.2 =
+= 1.6.0 =
 * Checked plugin for WordPress 7.2 compatibility.
-* Updated the block build tooling and dependencies to fix security issues reported by Dependabot.
+* Updated the block build tooling and all dependencies. This fixes every open Dependabot security alert.
 
 = 1.5.1 =
 * Fixed a critical error on all pages, including the admin, after updating to 1.5.0. The new news author service couldn't be found when the plugin was loaded.
