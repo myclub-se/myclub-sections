@@ -7,3 +7,6 @@ compile-plugin.sh
 tools
 myclub-sections.scss
 assets
+.nvmrc
+.npmrc
+node_modules
