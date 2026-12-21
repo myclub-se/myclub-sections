@@ -26,5 +26,20 @@ npm run build
 wp i18n make-json languages --no-purge
 python3 tools/update_translation_files.py
 
-# Create a zip file for the plugin
-zip -r myclub-sections.zip . -x "tools/*" -x ".idea/*" -x "*.git*" -x "node_modules/*" -x "compile-plugin.sh" -x ".nvmrc" -x ".npmrc" -x "myclub-sections.scss" -x ".distignore" -x ".gitignore" -x "assets/*"
+# Create a zip file for the plugin. Everything goes under a top-level
+# myclub-sections/ folder: without one, WordPress (7.1.4 and later) installs the
+# plugin in a folder with a random suffix, so an upload never replaces the
+# installed copy and the two copies clash.
+plugin_dir="$(pwd)"
+staging_dir="$(mktemp -d)"
+trap 'rm -rf "$staging_dir"' EXIT
+ln -s "$plugin_dir" "$staging_dir/myclub-sections"
+(
+  cd "$staging_dir" || exit 1
+  zip -r "$plugin_dir/myclub-sections.zip" myclub-sections \
+    -x "myclub-sections/tools/*" -x "myclub-sections/.idea/*" -x "*.git*" \
+    -x "myclub-sections/node_modules/*" -x "myclub-sections/compile-plugin.sh" \
+    -x "myclub-sections/.nvmrc" -x "myclub-sections/.npmrc" \
+    -x "myclub-sections/myclub-sections.scss" -x "myclub-sections/.distignore" \
+    -x "myclub-sections/assets/*" -x "myclub-sections/myclub-sections.zip"
+) || exit 1
