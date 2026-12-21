@@ -1,6 +1,6 @@
 {
   "name": "myclub-sections",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Blocks for displaying MyClub sections content on a WordPress site.",
   "author": "MyClub AB",
   "license": "GPL-2.0",
@@ -11,13 +11,12 @@
     "format": "wp-scripts format --webpack-src-dir=blocks/src/ --output-path=blocks/build/",
     "lint:css": "wp-scripts lint-style --webpack-src-dir=blocks/src/ --output-path=blocks/build/",
     "lint:js": "wp-scripts lint-js --webpack-src-dir=blocks/src/ --output-path=blocks/build/",
-    "packages-update": "wp-scripts packages-update --webpack-src-dir=blocks/src/ --output-path=blocks/build/",
-    "plugin-zip": "wp-scripts plugin-zip --webpack-src-dir=blocks/src/ --output-path=blocks/build/"
+    "packages-update": "wp-scripts packages-update --webpack-src-dir=blocks/src/ --output-path=blocks/build/"
   },
   "devDependencies": {
-    "@wordpress/blocks": "^15.16.0",
+    "@wordpress/blocks": "^16.2.0",
     "@wordpress/i18n": "^6.9.0",
-    "@wordpress/scripts": "^31.8.0"
+    "@wordpress/scripts": "^35.0.0"
   },
   "dependencies": {
     "@fullcalendar/core": "^6.1.20",
@@ -25,5 +24,21 @@
     "@fullcalendar/list": "^6.1.20",
     "@fullcalendar/timegrid": "^6.1.20",
     "@wordpress/server-side-render": "^6.19.0"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "serialize-javascript": "^7.1.5",
+    "css-what": "^8.1.0",
+    "markdownlint-cli": "0.48.0",
+    "markdown-it": "^14.3.3",
+    "glob@>=7 <14.0.6": "^15.0.9",
+    "minimatch@>=7 <11.0.8": "^11.0.20",
+    "sockjs": {
+      "uuid": "^11.1.1"
+    },
+    "npm-packlist": "^11.3.2",
+    "js-yaml@>=4 <4.3.2": "^4.3.3",
+    "smol-toml": "^1.9.1",
+    "katex": "^0.18.2"
   }
 }

@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Myclub Sections 1.0\n"
+"Project-Id-Version: MyClub Sections 1.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/myclub-sections\n"
 "POT-Creation-Date: 2026-05-08T11:16:26+00:00\n"
 "PO-Revision-Date: 2026-05-08 17:11+0200\n"
