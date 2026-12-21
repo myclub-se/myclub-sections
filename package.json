@@ -1,6 +1,6 @@
 {
   "name": "myclub-sections",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Blocks for displaying MyClub sections content on a WordPress site.",
   "author": "MyClub AB",
   "license": "GPL-2.0",
@@ -15,9 +15,9 @@
     "plugin-zip": "wp-scripts plugin-zip --webpack-src-dir=blocks/src/ --output-path=blocks/build/"
   },
   "devDependencies": {
-    "@wordpress/blocks": "^15.16.0",
+    "@wordpress/blocks": "^16.2.0",
     "@wordpress/i18n": "^6.9.0",
-    "@wordpress/scripts": "^31.8.0"
+    "@wordpress/scripts": "^35.0.0"
   },
   "dependencies": {
     "@fullcalendar/core": "^6.1.20",
@@ -25,5 +25,10 @@
     "@fullcalendar/list": "^6.1.20",
     "@fullcalendar/timegrid": "^6.1.20",
     "@wordpress/server-side-render": "^6.19.0"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "serialize-javascript": "^7.1.5",
+    "css-what": "^8.1.0"
   }
 }

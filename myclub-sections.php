@@ -4,9 +4,9 @@
 Plugin Name: MyClub Sections
 Plugin URI: https://github.com/myclub-se/myclub-sections
 Description: Retrieves section information from the MyClub member administration platform. Generates pages for sections defined in the MyClub platform.
-Version: 1.5.1
+Version: 1.5.2
 Requires at least: 6.4
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
 Author: MyClub AB
 Author URI: https://www.myclub.se
@@ -32,7 +32,7 @@ if ( file_exists( plugin_dir_path( __FILE__ ) . '/lib/autoload.php' ) ) {
 	require_once( plugin_dir_path( __FILE__ ) . '/lib/autoload.php' );
 }
 
-define( 'MYCLUB_SECTIONS_PLUGIN_VERSION', '1.5.1' );
+define( 'MYCLUB_SECTIONS_PLUGIN_VERSION', '1.5.2' );
 
 ImageTask::init();
 RefreshNewsTask::init();
